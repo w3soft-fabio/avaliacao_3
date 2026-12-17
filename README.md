@@ -1,6 +1,6 @@
 # Avaliação 3: Sistema de Chamados
 
-Projeto em trio, nível iniciante. Cada pessoa é responsável por uma tela, e a nota é individual.
+Projeto em trio, nível iniciante. Cada pessoa é responsável por uma tela.
 
 | Aluno | Parte | Branch |
 |---|---|---|
@@ -81,7 +81,7 @@ Implementar, na ordem dos números (procure por `TODO (C`):
 
 Explicar: como a tela se atualiza depois de criar ou excluir um comentário.
 
-Extra (sem nota): mudar o status com `PATCH /chamados/{id}`.
+Extra (opcional): mudar o status com `PATCH /chamados/{id}`.
 
 ## Git
 
@@ -116,12 +116,3 @@ Não façam commit dessas mudanças, senão os PRs vão ter conflito. Antes de c
 - HTTP com o pacote **Dio**.
 - Uma branch e um PR por pessoa. Outra pessoa revisa antes do merge.
 - Pode consultar documentação. Cada um precisa saber explicar o que entregou.
-
-## Avaliação individual (10 pontos)
-
-| Critério | Pontos |
-|---|---|
-| Sua parte funciona, inclusive com o servidor desligado (mostra erro) | 4 |
-| Explica o próprio código | 3 |
-| Faz uma pequena mudança na parte de um colega | 2 |
-| Revisa o PR de um colega com um comentário útil | 1 |
