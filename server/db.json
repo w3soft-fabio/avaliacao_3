@@ -1,0 +1,16 @@
+{
+  "tecnicos": [
+    { "id": 1, "nome": "Ana Lima" },
+    { "id": 2, "nome": "Bruno Alves" },
+    { "id": 3, "nome": "Carla Nunes" }
+  ],
+  "chamados": [
+    { "id": 1, "titulo": "Impressora não imprime", "descricao": "A impressora do financeiro não responde.", "status": "aberto", "tecnicoId": 1, "criadoEm": "2026-12-14T09:00:00Z" },
+    { "id": 2, "titulo": "Sem acesso ao e-mail", "descricao": "Senha recusada desde ontem.", "status": "em_andamento", "tecnicoId": 2, "criadoEm": "2026-12-15T10:30:00Z" },
+    { "id": 3, "titulo": "Computador lento", "descricao": "Demora para abrir os programas.", "status": "resolvido", "tecnicoId": 3, "criadoEm": "2026-12-10T14:00:00Z" }
+  ],
+  "comentarios": [
+    { "id": 1, "chamadoId": 1, "texto": "Cabo de rede verificado.", "criadoEm": "2026-12-14T11:00:00Z" },
+    { "id": 2, "chamadoId": 2, "texto": "Aguardando o usuário testar.", "criadoEm": "2026-12-15T15:00:00Z" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "avaliacao_3-workspace",
+  "version": "1.0.0",
+  "description": "Workspace com Flutter e Mock REST API Server para Avaliação 3",
+  "scripts": {
+    "start": "npm --prefix server start",
+    "setup": "npm --prefix server install"
+  }
+}
