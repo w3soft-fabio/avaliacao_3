@@ -85,13 +85,14 @@ Extra (sem nota): mudar o status com `PATCH /chamados/{id}`.
 
 ## Git
 
-O projeto base, com os modelos, já está na `main`. Cada pessoa cria a própria branch a partir dela,
+O projeto base, com os modelos, já está na `main`. Cada pessoa já tem a própria branch, criada a partir dela,
 com o **próprio nome** (veja a tabela no início), e faz nela todos os TODOs da **sua parte**:
 
-    git checkout main
-    git pull
-    git checkout -b feature_fabio        # Felipe: feature_felipe   Marcos: feature_marcos
-    git push -u origin feature_fabio
+    git clone https://github.com/w3soft-fabio/avaliacao_3.git
+    cd avaliacao_3
+    git checkout feature_fabio        # Felipe: feature_felipe   Marcos: feature_marcos
+
+Se já tiver clonado antes, rode `git fetch` antes do `git checkout`.
 
 Faça commits ao longo do trabalho, de preferência um por TODO (ex.: `git commit -m "A2: FutureBuilder"`).
 
